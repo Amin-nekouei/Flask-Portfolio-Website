@@ -14,7 +14,7 @@ My personal portfolio site, built with Python and Flask. It has four pages (abou
 | `/` | About me: background, studies and interests |
 | `/projects/` | Project cards with descriptions, dates and technologies |
 | `/resume` | Education, skills, academic projects and work experience |
-| `/contact` | Contact details |
+| `/contact` | Contact form |
 
 ## How it works
 
